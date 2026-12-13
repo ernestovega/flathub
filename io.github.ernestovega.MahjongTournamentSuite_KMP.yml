@@ -36,8 +36,8 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://github.com/ernestovega/MahjongTournamentSuite_KMP/releases/download/desktop-v1.0.686/mts-linux-x64.tar.gz
-        sha256: d6ef0ea96f0fa2bd875555a8dd91842f04f4b98523c5117fe75badea3764ba50
+        url: https://github.com/ernestovega/MahjongTournamentSuite_KMP/releases/download/desktop-v1.0.692/mts-linux-x64.tar.gz
+        sha256: ca4e201ab5aa2a0ad4f6f7c5a6450ae67fabc7456dec9f1b897695788ec5be1a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/ernestovega/MahjongTournamentSuite_KMP/releases/latest
